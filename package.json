@@ -5,20 +5,33 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-    "start": "next start"
+    "start": "next start",
+    "lint": "eslint --max-warnings 0",
+    "format": "prettier --write app components lib tests README.md '*.{json,mjs,mts,ts}'",
+    "format:check": "prettier --check app components lib tests README.md '*.{json,mjs,mts,ts}'",
+    "typecheck": "next typegen && tsc --noEmit",
+    "test": "vitest run"
   },
   "dependencies": {
     "@vercel/analytics": "^2.0.1",
-    "next": "16.2.9",
-    "react": "^19.2.7",
-    "react-dom": "^19.2.7"
+    "next": "16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
   },
   "devDependencies": {
-    "@tailwindcss/postcss": "^4",
-    "@types/node": "^20",
-    "@types/react": "^19",
-    "@types/react-dom": "^19",
-    "tailwindcss": "^4",
-    "typescript": "^5"
+    "@eslint/js": "^10.0.1",
+    "@testing-library/dom": "^10.4.2",
+    "@testing-library/jest-dom": "^8.0.0",
+    "@testing-library/react": "^16.3.3",
+    "@types/node": "^24.19.5",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "eslint": "^10.17.0",
+    "eslint-config-next": "16.5.3",
+    "jsdom": "^31.3.0",
+    "prettier": "^3.10.3",
+    "typescript": "^5",
+    "typescript-eslint": "^8.77.0",
+    "vitest": "^5.1.2"
   }
 }

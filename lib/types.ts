@@ -1,14 +1,11 @@
-export interface Experience {
-  period: string;
-  type?: string;
-  active?: boolean;
+export interface Role {
+  id: string;
+  /** Sets the size of the title. "now" also fills the row with lime. */
+  tier: "now" | "senior" | "mid" | "first";
   title: string;
-  company: string;
-  description: string;
-}
-
-export interface SocialLink {
-  platform: string;
-  href: string;
-  label: string;
+  employer: string;
+  via?: string;
+  type: "Full-time" | "Contract";
+  years: string;
+  paragraphs: string[];
 }

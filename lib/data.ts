@@ -1,80 +1,138 @@
-import type { Experience, SocialLink } from "@/lib/types";
+import type { Role } from "@/lib/types";
 
-export const socialLinks: SocialLink[] = [
-  {
-    platform: "linkedin",
-    href: "https://www.linkedin.com/in/oarnosa/",
-    label: "LinkedIn",
-  },
-  {
-    platform: "github",
-    href: "https://github.com/oarnosa",
-    label: "GitHub",
-  },
-  {
-    platform: "email",
-    href: "mailto:oarnosa@gmail.com",
-    label: "Email",
-  },
-];
-
-export const resumeLink: SocialLink = {
-  platform: "resume",
-  href: "/orlando-arnosa-resume.pdf",
-  label: "Resume",
+export const site = {
+  name: "Orlando Arnosa",
+  jobTitle: "Solutions Architect",
+  url: "https://orlandoarnosa.com",
+  description:
+    "Orlando Arnosa is a solutions architect and hands-on engineer. For 8 years he has connected ERPs, CRMs, storefronts and warehouses, both digital and physical.",
+  paper: "#fcfcf9",
 };
 
-export const experiences: Experience[] = [
+export const links = {
+  linkedin: "https://www.linkedin.com/in/oarnosa/",
+  github: "https://github.com/oarnosa",
+  resume: "/orlando-arnosa-resume.pdf",
+  email: "mailto:oarnosa@gmail.com",
+};
+
+export const degree = {
+  year: "2018",
+  name: "B.S. in Computer Science",
+  school: "Florida International University",
+};
+
+export const roles: Role[] = [
   {
-    period: "2025–present",
-    active: true,
-    title: "Senior Full Stack Developer",
-    company: "Artivo Surfaces",
-    description:
-      "Three ERPs, 18+ storefronts, and the C#/.NET middleware keeping a 225K+ SKU catalog in sync.",
-  },
-  {
-    period: "2026–present",
+    id: "raftrx",
+    tier: "now",
+    title: "Solutions Architect",
+    employer: "RAFTRx",
     type: "Contract",
-    active: true,
-    title: "Senior Software Engineer",
-    company: "RAFTRx",
-    description:
-      "Solo-built Python ELT platform pushing ~19M rows into an Azure warehouse.",
+    years: "2026 - Present",
+    paragraphs: [
+      "I designed and built a 40M+ row Azure SQL warehouse as the only engineer.",
+      "I built an MCP server that connects Claude to the warehouse. Executives sign in with Microsoft and query live company data.",
+      "I shipped 30+ production releases in 5\u00a0months with agentic AI development.",
+      "I delivered 6 projects directly with the client's CIO and finance leaders. I wrote the proposals and set the scope and pricing.",
+    ],
   },
   {
-    period: "2025–2026",
+    id: "artivo",
+    tier: "now",
+    title: "Tech Lead",
+    employer: "Artivo Surfaces",
+    type: "Full-time",
+    years: "2026 - Present",
+    paragraphs: [
+      "I own the integration architecture for 18+ storefronts and 3 ERPs. I designed the Boomi iPaaS layer to replace the point-to-point integrations between them.",
+      "One of those stores processes $64M a year in payments.",
+      "I lead an in-house and offshore team of 12 that launched 8 storefronts.",
+      "I architected the C#/.NET middleware and REST APIs that sync pricing and inventory for 250K+ SKUs across 10+ platforms.",
+    ],
+  },
+  {
+    id: "artivo-developer",
+    tier: "senior",
+    title: "Senior Full Stack Developer",
+    employer: "Artivo Surfaces",
+    type: "Full-time",
+    years: "2025 - 2026",
+    paragraphs: [
+      "I integrated Salsify PIM and HubSpot with the ERPs and storefronts. Content for 20K SKUs syncs in real time.",
+      "I eliminated manual entry errors with a .NET integration that sends hundreds of ERP orders a day to 2\u00a0warehouse lifts.",
+    ],
+  },
+  {
+    id: "michigan",
+    tier: "senior",
+    title: "Senior Full Stack Developer",
+    employer: "State of Michigan (MDHHS)",
+    via: "Palladian Partners / Altarum",
     type: "Contract",
+    years: "2025 - 2026",
+    paragraphs: [
+      "I led frontend engineering on a 12-month program that replaced paper certification for 4,000+ behavioral health professionals.",
+      "I architected the Next.js frontend for headless Drupal on OpenShift. It met the contracted 99.99% uptime and sub-200 ms TTFB.",
+      "I integrated state single sign-on with field-level permissions for 3 user tiers.",
+    ],
+  },
+  {
+    id: "mosaic-senior",
+    tier: "senior",
     title: "Senior Full Stack Developer",
-    company: "Palladian Partners / Altarum",
-    description:
-      "State of Michigan's peer-certification platform. Took 4,000+ behavioral health pros off paper.",
+    employer: "Mosaic Companies",
+    type: "Full-time",
+    years: "2024 - 2025",
+    paragraphs: [
+      "I led ERP integrations for 100K+ SKUs across Amazon, eBay and Wayfair.",
+      "I owned development and performance for 12+ ecommerce and marketing sites with 420K+ unique visits a month.",
+    ],
   },
   {
-    period: "2024–2025",
-    title: "Senior Full Stack Developer",
-    company: "Mosaic Companies",
-    description:
-      "A dozen ecommerce sites, 420K+ monthly visits, and the marketplace pipes behind them.",
-  },
-  {
-    period: "2023–2024",
+    id: "mosaic",
+    tier: "mid",
     title: "Full Stack Developer",
-    company: "Mosaic Companies",
-    description:
-      "Shipped a pre-sales app that did $250K+ in its first quarter, plus the integrations everything else ran on.",
+    employer: "Mosaic Companies",
+    type: "Full-time",
+    years: "2023 - 2024",
+    paragraphs: [
+      "I built a pre-order app that brought in $250K+ in revenue in its first quarter.",
+      "I built the ERP and marketplace integrations that synced product, pricing and inventory.",
+    ],
   },
   {
-    period: "2021–2023",
+    id: "southeast",
+    tier: "mid",
     title: "Full Stack Developer",
-    company: "Surfaces Southeast",
-    description:
-      "Built the whole digital ecosystem, including an offline PWA for sales teams pitching Lowe's and Floor & Decor.",
+    employer: "Surfaces Southeast",
+    type: "Full-time",
+    years: "2021 - 2023",
+    paragraphs: [
+      "I built RFID and QR inventory tracking for 50+ locations.",
+      "I built an installable offline app that sales teams used to present products to Lowe's and Floor & Decor.",
+    ],
   },
   {
-    period: "2018–2021",
-    title: "Implementation & Support Engineer",
-    company: "Magaya Corporation",
-    description: "Logistics SaaS. Where it all started.",
+    id: "magaya",
+    tier: "first",
+    title: "Software Implementation Engineer",
+    employer: "Magaya Corporation",
+    type: "Full-time",
+    years: "2020 - 2021",
+    paragraphs: [
+      "I led logistics SaaS rollouts from requirements through go-live.",
+    ],
+  },
+  {
+    id: "magaya-support",
+    tier: "first",
+    title: "Software Support Engineer",
+    employer: "Magaya Corporation",
+    type: "Full-time",
+    years: "2018 - 2020",
+    paragraphs: [
+      "I supported Magaya's freight, inventory and customer modules. It's\u00a0where it all started.",
+    ],
   },
 ];

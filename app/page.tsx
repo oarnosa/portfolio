@@ -1,54 +1,57 @@
-import { ExperienceSection } from "@/components/experience-section";
-import { SocialLinks } from "@/components/social-links";
+import type { Metadata } from "next";
+import { Experience } from "@/components/experience";
+import { StructuredData } from "@/components/structured-data";
+import { links, site } from "@/lib/data";
+
+export const metadata: Metadata = { alternates: { canonical: "/" } };
 
 export default function Home() {
   return (
-    <div className="min-h-screen">
-      <div className="mx-auto max-w-[50rem] px-6 pb-16 pt-12 sm:pt-20">
-        <header className="space-y-6">
-          <h1 className="animate-reveal text-[2rem] font-semibold leading-10 tracking-tight">
-            Hey, I&apos;m Orlando.
-          </h1>
-
-          <div className="animate-reveal [animation-delay:80ms] space-y-4 text-base text-muted-foreground">
-            <p>
-              I&apos;ve spent the last seven years wiring frontends to the
-              systems that actually run businesses. ERPs, marketplaces, legacy
-              databases that don&apos;t play nice with anything. These days
-              it&apos;s ecommerce integrations, data pipelines, and teaching
-              warehouse robots to take orders from an ERP.
-            </p>
-            <p>
-              TypeScript, C#, or Python, whatever the job needs. AI in the loop
-              to ship fast without cutting corners. Proud girl dad with a boy on
-              the way.
-            </p>
-          </div>
-
-          <SocialLinks className="animate-reveal [animation-delay:160ms]" />
-        </header>
-
-        <main>
-          <ExperienceSection />
-
-          <p className="animate-reveal text-base text-muted-foreground [animation-delay:600ms]">
-            Always up for an interesting problem, or sharing toddler survival
-            tips.{" "}
-            <a
-              href="mailto:oarnosa@gmail.com"
-              className="link-draw font-medium text-accent"
-            >
-              Say hi
-            </a>
-            .
+    <>
+      <StructuredData />
+      <header>
+        <h1>
+          {site.name} <span>{site.jobTitle}</span>
+        </h1>
+        <p>
+          I&apos;m a solutions architect and <span>hands-on</span> engineer. For
+          8&nbsp;years I&apos;ve connected ERPs, CRMs, storefronts and
+          warehouses, both digital and physical.
+        </p>
+        <address>
+          <a href={links.email}>Email</a> <a href={links.linkedin}>LinkedIn</a>{" "}
+          <a href={links.github}>GitHub</a>{" "}
+          <a
+            href={links.resume}
+            target="_blank"
+            rel="noopener"
+            aria-label="Resume (PDF, opens in a new tab)"
+          >
+            Resume
+          </a>
+        </address>
+        <p>
+          <span>I work in Python, C#/.NET and TypeScript.</span> I build with
+          agentic AI tools every day.
+        </p>
+      </header>
+      <main>
+        <Experience />
+        <div className="end">
+          <p>
+            {"Dad of 2, pulled between princesses and dinosaurs. "}
+            <span>
+              {"Always up for an interesting problem, or sharing "}
+              <span className="together">toddler survival tips.</span>{" "}
+              <a href={links.email}>Say hi.</a>
+            </span>
           </p>
-
-          <footer className="animate-reveal mt-12 flex items-center justify-between border-t border-border pt-6 font-mono text-xs text-muted-foreground/80 [animation-delay:640ms]">
-            <span>© 2026 Orlando Arnosa</span>
-            <span>Miami, FL</span>
-          </footer>
-        </main>
-      </div>
-    </div>
+        </div>
+      </main>
+      <footer>
+        <p>{`© ${String(new Date().getFullYear())} ${site.name}`}</p>
+        <p>I work remotely from Miami, FL.</p>
+      </footer>
+    </>
   );
 }
