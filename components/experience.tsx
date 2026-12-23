@@ -1,12 +1,12 @@
 import { degree, roles } from "@/lib/data";
 import type { Role } from "@/lib/types";
 
-// Matches compounds with two or more hyphens, like "point-to-point".
-const longCompound = /(\w+(?:-\w+){2,})/;
+// Matches hyphenated words, like "12-month" and "point-to-point".
+const hyphenated = /(\w+(?:-\w+)+)/;
 
 /** Splitting on a captured group puts every match at an odd index. */
 function keepCompoundsTogether(text: string) {
-  return text.split(longCompound).map((part, i) =>
+  return text.split(hyphenated).map((part, i) =>
     i % 2 ? (
       <span className="together" key={part}>
         {part}

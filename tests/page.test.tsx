@@ -108,9 +108,12 @@ describe("experience", () => {
     expect(marked.map((row) => row.id)).toEqual(["raftrx", "artivo"]);
   });
 
-  it("keeps point-to-point on one line", () => {
-    expect(screen.getByText("point-to-point")).toHaveClass("together");
-  });
+  it.each(["point-to-point", "12-month", "in-house"])(
+    "keeps %s on one line",
+    (word) => {
+      expect(screen.getByText(word)).toHaveClass("together");
+    },
+  );
 
   it("ends with his degree", () => {
     expect(
