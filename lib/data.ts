@@ -5,7 +5,7 @@ export const site = {
   jobTitle: "Solutions Architect",
   url: "https://orlandoarnosa.com",
   description:
-    "Orlando Arnosa is a solutions architect and hands-on engineer. For 8 years he has connected ERPs, CRMs, storefronts and warehouses, both digital and physical.",
+    "Orlando Arnosa is a solutions architect and hands-on engineer. For 8+ years he has connected ERPs, CRMs, storefronts and warehouses, both digital and physical.",
   paper: "#fcfcf9",
 };
 

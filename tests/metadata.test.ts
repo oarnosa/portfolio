@@ -7,7 +7,7 @@ describe("metadata", () => {
   it("describes him as a solutions architect", () => {
     expect(metadata.title).toBe("Orlando Arnosa | Solutions Architect");
     expect(metadata.description).toBe(
-      "Orlando Arnosa is a solutions architect and hands-on engineer. For 8 years he has connected ERPs, CRMs, storefronts and warehouses, both digital and physical.",
+      "Orlando Arnosa is a solutions architect and hands-on engineer. For 8+ years he has connected ERPs, CRMs, storefronts and warehouses, both digital and physical.",
     );
   });
 

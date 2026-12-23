@@ -15,7 +15,7 @@ export default function Home() {
         </h1>
         <p>
           I&apos;m a solutions architect and <span>hands-on</span> engineer. For
-          8&nbsp;years I&apos;ve connected ERPs, CRMs, storefronts and
+          8+&nbsp;years I&apos;ve connected ERPs, CRMs, storefronts and
           warehouses, both digital and physical.
         </p>
         <address>

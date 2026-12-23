@@ -29,7 +29,7 @@ describe("intro", () => {
   it("says what he does and what he works in", () => {
     const banner = screen.getByRole("banner");
     expect(banner).toHaveTextContent(
-      "I'm a solutions architect and hands-on engineer. For 8 years I've connected ERPs, CRMs, storefronts and warehouses, both digital and physical.",
+      "I'm a solutions architect and hands-on engineer. For 8+ years I've connected ERPs, CRMs, storefronts and warehouses, both digital and physical.",
     );
     expect(banner).toHaveTextContent(
       "I work in Python, C#/.NET and TypeScript. I build with agentic AI tools every day.",
