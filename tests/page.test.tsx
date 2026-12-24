@@ -133,7 +133,7 @@ describe("closing", () => {
     expect(footer).toHaveTextContent(
       `© ${String(new Date().getFullYear())} Orlando Arnosa`,
     );
-    expect(footer).toHaveTextContent("I work remotely from Miami, FL.");
+    expect(footer).toHaveTextContent("I work remote from Miami, FL.");
   });
 
   it("has no images", () => {

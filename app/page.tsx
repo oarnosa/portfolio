@@ -50,7 +50,7 @@ export default function Home() {
       </main>
       <footer>
         <p>{`© ${String(new Date().getFullYear())} ${site.name}`}</p>
-        <p>I work remotely from Miami, FL.</p>
+        <p>I work remote from Miami, FL.</p>
       </footer>
     </>
   );
